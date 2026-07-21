@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Test Paksa Koneksi Google Drive</h2>
+    <form action="https://script.google.com/macros/s/AKfycbzz5bAihK3ForXrmiLStlUJxPaljXUw3oNDi1_oa1efG1mhv9T7S2gbHKa-_-G160ePDg/exec" method="POST">
+        <!-- Ini adalah kode Base64 untuk gambar titik hitam kecil (hanya 1 pixel untuk tes ringan) -->
+        <input type="hidden" name="filename" value="test_paksa.jpg">
+        <input type="hidden" name="base64" value="iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=">
+        <button type="submit" style="padding: 20px; background: red; color: white; font-size: 20px;">KIRIM PAKSA KE DRIVE</button>
+    </form>
+</body>
+</html>
